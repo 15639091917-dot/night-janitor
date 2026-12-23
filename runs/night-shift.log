@@ -1,0 +1,83 @@
+2026-12-23T11:31:30.167Z [crew] night shift starting; 0 cycles already checkpointed
+2026-12-23T11:31:30.181Z [scout] cycle 1: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T11:31:30.182Z [fixer] cycle 1: docs in sync, no change needed
+2026-12-23T11:31:30.301Z [verifier] cycle 1: governed check passed
+2026-12-23T11:31:30.302Z [reporter] cycle 1: morning report updated, checkpoint saved
+2026-12-23T11:31:30.303Z [crew] sleeping 300s until next cycle
+2026-12-23T11:36:30.403Z [scout] cycle 2: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T11:36:30.419Z [fixer] cycle 2: docs in sync, no change needed
+2026-12-23T11:36:30.524Z [verifier] cycle 2: governed check passed
+2026-12-23T11:36:30.525Z [reporter] cycle 2: morning report updated, checkpoint saved
+2026-12-23T11:36:30.525Z [crew] sleeping 300s until next cycle
+2026-12-23T11:41:30.630Z [scout] cycle 3: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T11:41:30.642Z [fixer] cycle 3: docs in sync, no change needed
+2026-12-23T11:41:30.817Z [verifier] cycle 3: governed check passed
+2026-12-23T11:41:30.818Z [reporter] cycle 3: morning report updated, checkpoint saved
+2026-12-23T11:41:30.818Z [crew] sleeping 300s until next cycle
+2026-12-23T11:46:30.925Z [scout] cycle 4: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T11:46:30.950Z [fixer] cycle 4: docs in sync, no change needed
+2026-12-23T11:46:31.175Z [verifier] cycle 4: governed check passed
+2026-12-23T11:46:31.177Z [reporter] cycle 4: morning report updated, checkpoint saved
+2026-12-23T11:46:31.177Z [crew] sleeping 300s until next cycle
+2026-12-23T11:51:31.340Z [scout] cycle 5: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T11:51:31.359Z [fixer] cycle 5: docs in sync, no change needed
+2026-12-23T11:51:31.563Z [verifier] cycle 5: governed check passed
+2026-12-23T11:51:31.564Z [reporter] cycle 5: morning report updated, checkpoint saved
+2026-12-23T11:51:31.565Z [crew] sleeping 300s until next cycle
+2026-12-23T11:56:31.679Z [scout] cycle 6: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T11:56:31.693Z [fixer] cycle 6: docs in sync, no change needed
+2026-12-23T11:56:31.875Z [verifier] cycle 6: governed check passed
+2026-12-23T11:56:31.876Z [reporter] cycle 6: morning report updated, checkpoint saved
+2026-12-23T11:56:31.876Z [crew] sleeping 300s until next cycle
+2026-12-23T12:01:31.923Z [scout] cycle 7: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T12:01:31.951Z [fixer] cycle 7: docs in sync, no change needed
+2026-12-23T12:01:32.148Z [verifier] cycle 7: governed check passed
+2026-12-23T12:01:32.149Z [reporter] cycle 7: morning report updated, checkpoint saved
+2026-12-23T12:01:32.149Z [crew] sleeping 300s until next cycle
+2026-12-23T15:25:24.913Z [crew] night shift starting; 7 cycles already checkpointed
+2026-12-23T15:25:24.919Z [scout] cycle 8: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T15:25:24.920Z [fixer] cycle 8: docs in sync, no change needed
+2026-12-23T15:25:25.014Z [verifier] cycle 8: governed check passed
+2026-12-23T15:25:25.016Z [reporter] cycle 8: morning report updated, checkpoint saved
+2026-12-23T15:25:25.017Z [crew] sleeping 300s until next cycle
+2026-12-23T17:36:25.043Z [crew] night shift starting; 8 cycles already checkpointed
+2026-12-23T17:36:25.050Z [scout] cycle 9: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T17:36:25.050Z [fixer] cycle 9: docs in sync, no change needed
+2026-12-23T17:36:25.162Z [verifier] cycle 9: governed check passed
+2026-12-23T17:36:25.165Z [reporter] cycle 9: morning report updated, checkpoint saved
+2026-12-23T17:36:25.166Z [crew] sleeping 300s until next cycle
+2026-12-23T17:41:25.304Z [scout] cycle 10: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T17:41:25.310Z [fixer] cycle 10: docs in sync, no change needed
+2026-12-23T17:41:25.441Z [verifier] cycle 10: governed check passed
+2026-12-23T17:41:25.442Z [reporter] cycle 10: morning report updated, checkpoint saved
+2026-12-23T17:41:25.442Z [crew] sleeping 300s until next cycle
+2026-12-23T17:46:25.520Z [scout] cycle 11: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T17:46:25.540Z [fixer] cycle 11: docs in sync, no change needed
+2026-12-23T17:46:25.744Z [verifier] cycle 11: governed check passed
+2026-12-23T17:46:25.746Z [reporter] cycle 11: morning report updated, checkpoint saved
+2026-12-23T17:46:25.746Z [crew] sleeping 300s until next cycle
+2026-12-23T17:51:25.819Z [scout] cycle 12: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T17:51:25.834Z [fixer] cycle 12: docs in sync, no change needed
+2026-12-23T17:51:26.025Z [verifier] cycle 12: governed check passed
+2026-12-23T17:51:26.026Z [reporter] cycle 12: morning report updated, checkpoint saved
+2026-12-23T17:51:26.026Z [crew] sleeping 300s until next cycle
+2026-12-23T17:56:26.206Z [scout] cycle 13: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T17:56:26.241Z [fixer] cycle 13: docs in sync, no change needed
+2026-12-23T17:56:26.375Z [verifier] cycle 13: governed check passed
+2026-12-23T17:56:26.376Z [reporter] cycle 13: morning report updated, checkpoint saved
+2026-12-23T17:56:26.377Z [crew] sleeping 300s until next cycle
+2026-12-23T18:01:26.473Z [scout] cycle 14: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T18:01:26.499Z [fixer] cycle 14: docs in sync, no change needed
+2026-12-23T18:01:26.666Z [verifier] cycle 14: governed check passed
+2026-12-23T18:01:26.667Z [reporter] cycle 14: morning report updated, checkpoint saved
+2026-12-23T18:01:26.667Z [crew] sleeping 300s until next cycle
+2026-12-23T18:06:26.851Z [scout] cycle 15: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T18:06:26.863Z [fixer] cycle 15: docs in sync, no change needed
+2026-12-23T18:06:27.046Z [verifier] cycle 15: governed check passed
+2026-12-23T18:06:27.047Z [reporter] cycle 15: morning report updated, checkpoint saved
+2026-12-23T18:06:27.047Z [crew] sleeping 300s until next cycle
+2026-12-23T18:11:27.198Z [scout] cycle 16: 3 exports, drift missing=[] stale=[], markers=1
+2026-12-23T18:11:27.220Z [fixer] cycle 16: docs in sync, no change needed
+2026-12-23T18:11:27.401Z [verifier] cycle 16: governed check passed
+2026-12-23T18:11:27.403Z [reporter] cycle 16: morning report updated, checkpoint saved
+2026-12-23T18:11:27.403Z [crew] night shift finished
